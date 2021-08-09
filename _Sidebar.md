@@ -7,7 +7,7 @@ Topics:
 - PostgreSql (Quick Implementation)
 	- [Install Package](Install-Package)
 	- [Startup Configuration](Startup-Configuration)
-	- [Implementation](Implementation)
+	- [Define Hook](Define-Hook)
 
 - Customization
 	- [Hook Service Customization](HookServiceCustomization)
