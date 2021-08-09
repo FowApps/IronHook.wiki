@@ -47,3 +47,65 @@ public class CustomersController : ControllerBase
     }
 }
 ```
+
+### Sample Response
+```json
+[
+  {
+    "headers": {
+      "Date": "Mon, 09 Aug 2021 09:31:47 GMT",
+      "Location": "http://www.xxx.com/v1/customers",
+      "Server": "Caddy"
+    },
+    "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "statusCode": 301,
+    "isExceeded": false,
+    "eventName": "Hook of Customer Created",
+    "url": "https://xxx.com/v1/customers",
+    "requestId": "5a3c6001-70fb-44e0-bf44-bd7562267c81",
+    "notifyEmail": "info@ironhook.com"
+  },
+  {
+    "headers": {
+      "Date": "Mon, 09 Aug 2021 09:31:48 GMT",
+      "Location": "http://www.xxx.com/v1/customers",
+      "Server": "Caddy"
+    },
+    "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "statusCode": 301,
+    "isExceeded": false,
+    "eventName": "Hook of Customer Created",
+    "url": "https://xxx.com/v1/customers",
+    "requestId": "5a3c6001-70fb-44e0-bf44-bd7562267c81",
+    "notifyEmail": "info@ironhook.com"
+  },
+  {
+    "headers": {
+      "Date": "Mon, 09 Aug 2021 09:31:48 GMT",
+      "Location": "http://www.xxx.com/v1/customers",
+      "Server": "Caddy"
+    },
+    "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "statusCode": 301,
+    "isExceeded": false,
+    "eventName": "Hook of Customer Created",
+    "url": "https://xxx.com/v1/customers",
+    "requestId": "5a3c6001-70fb-44e0-bf44-bd7562267c81",
+    "notifyEmail": "info@ironhook.com"
+  },
+  {
+    "headers": {
+      "Date": "Mon, 09 Aug 2021 09:31:48 GMT",
+      "Location": "http://www.xxx.com/v1/customers",
+      "Server": "Caddy"
+    },
+    "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "statusCode": 301,
+    "isExceeded": true,
+    "eventName": "Hook of Customer Created",
+    "url": "https://xxx.com/v1/customers",
+    "requestId": "5a3c6001-70fb-44e0-bf44-bd7562267c81",
+    "notifyEmail": "info@ironhook.com"
+  }
+]
+```
