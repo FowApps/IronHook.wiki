@@ -10,6 +10,7 @@ Topics:
 	- [Define Hook](Define-Hook)
 	- [Delete Hook](Delete-Hook)
 	- [Raise Hook](Raise-Hook)
+	- [More Hook Extensions](Hook-Extensions)
 
 - Customization
 	- [Hook Service Customization](HookServiceCustomization)
