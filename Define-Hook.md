@@ -51,3 +51,5 @@ var hook = new Hook
 await hookService.AddAsync(hook);
 
 ```
+
+[Next Page](https://github.com/FowApps/IronHook/wiki/Delete-Hook)
