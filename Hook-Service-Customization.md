@@ -74,3 +74,38 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
+Or you can inherit from the DefaultHookService<TDbContext> class and override the methods you want.
+
+```csharp
+public class CustomizeHookService : DefaultHookService<IronHookPostgreSqlDbContext>
+{
+    public CustomizeHookService(IronHookPostgreSqlDbContext dbContext, IHookOperator hookOperator) : base(dbContext, hookOperator)
+    {
+    }
+
+    public override Task<Hook> AddAsync(Hook hook)
+    {
+        return base.AddAsync(hook);
+    }
+}
+```
+To be able to use it with Dependency Injection, you must add it as a Transient in Startup.cs.
+
+```csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddControllersWithViews();
+
+    services.AddIronHook(options =>
+    {
+        options.UseNpgsql(Configuration.GetConnectionString("Default"));
+    });
+
+    services.AddTransient<IHookService<IronHookPostgreSqlDbContext>, CustomizeHookService>();
+
+}
+```
+
+
+
+
