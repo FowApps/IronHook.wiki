@@ -109,3 +109,5 @@ public class CustomersController : ControllerBase
   }
 ]
 ```
+
+See [Hook Service Extensions](https://github.com/FowApps/IronHook/wiki/Hook-Extensions) for more information.
