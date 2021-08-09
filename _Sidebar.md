@@ -6,7 +6,7 @@ Topics:
 
 - PostgreSql (Quick Implementation)
 	- [Install Package](Install-Package)
-	- [Startup Configuration](StartupConfiguration)
+	- [Startup Configuration](Startup-Configuration)
 	- [Implementation](Implementation)
 
 - Customization
