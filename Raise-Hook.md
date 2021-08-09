@@ -42,7 +42,7 @@ public class CustomersController : ControllerBase
             Phone = model.Phone
         });
         await sampleDbContext.SaveChangesAsync();
-        var response = await hookService.RaiseHookAsync(EventNames.CUSTOMER_CREATED, "1", entity.Entity);
+        var response = await hookService.RaiseHookAsync(EventNames.CUSTOMER_CREATED, "1", entity.Entity);  // <---
         return Ok(response);
     }
 }
