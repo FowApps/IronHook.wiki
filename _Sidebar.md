@@ -9,6 +9,7 @@ Topics:
 	- [Startup Configuration](Startup-Configuration)
 	- [Define Hook](Define-Hook)
 	- [Delete Hook](Delete-Hook)
+	- [Raise Hook](Raise-Hook)
 
 - Customization
 	- [Hook Service Customization](HookServiceCustomization)
