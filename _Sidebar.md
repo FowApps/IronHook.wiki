@@ -8,7 +8,7 @@ Topics:
 	- [Install Package](Install-Package)
 	- [Startup Configuration](Startup-Configuration)
 	- [Define Hook](Define-Hook)
-        - [Delete Hook](Delete-Hook)
+	- [Delete Hook](Delete-Hook)
 
 - Customization
 	- [Hook Service Customization](HookServiceCustomization)
