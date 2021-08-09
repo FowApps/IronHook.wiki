@@ -13,8 +13,8 @@ Topics:
 	- [More Hook Extensions](Hook-Extensions)
 
 - Customization
-	- [Hook Service Customization](HookServiceCustomization)
-	- [Hook Operator Customization](HookOperatorCustomization)
+	- [Hook Service Customization](Hook-Service-Customization)
+	- [Hook Operator Customization](Hook-Operator-Customization)
 
 - Other
 	- [GitFlow](GitFlow)
