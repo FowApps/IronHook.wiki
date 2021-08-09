@@ -20,3 +20,5 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 ```
 
 Now you can start hook operations.
+
+[Next Page](https://github.com/FowApps/IronHook/wiki/Define-Hook)
