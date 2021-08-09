@@ -5,7 +5,7 @@ Topics:
 	- [What is Web Hook?](Home)
 
 - PostgreSql (Quick Implementation)
-	- [Install Package](InstallPackage)
+	- [Install Package](Install-Package)
 	- [Startup Configuration](StartupConfiguration)
 	- [Implementation](Implementation)
 
