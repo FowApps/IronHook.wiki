@@ -8,8 +8,7 @@ Topics:
 	- [PostgreSql](PostgreSql)
 	- [SQL Server](SQL-Server)
 
-- PostgreSql (Quick Implementation)
-	- [Install Package](Install-Package)
+- Quick Implementation
 	- [Startup Configuration](Startup-Configuration)
 	- [Define Hook](Define-Hook)
 	- [Delete Hook](Delete-Hook)
