@@ -4,7 +4,7 @@
 /// <summary>
 /// This interface includes business endpoints for Hook
 /// </summary>
-public interface IHookService<TDbContext> where TDbContext : IIronHookContext
+public interface IHookService
 {
     /// <summary>
     /// Add Hook
@@ -16,7 +16,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// Task
     /// </returns>
     Task<Hook> AddAsync(Hook hook);
-
     /// <summary>
     /// Add Hook
     /// </summary>
@@ -27,7 +26,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// Task
     /// </returns>
     Task<HookRequest> AddRequestAsync(HookRequest request);
-
     /// <summary>
     /// Update Hook
     /// </summary>
@@ -38,7 +36,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// Task
     /// </returns>
     Task<Hook> UpdateAsync(Hook hook);
-
     /// <summary>
     /// Remove Hook
     /// </summary>
@@ -49,7 +46,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// Task
     /// </returns>
     Task RemoveAsync(Guid hookId);
-
     /// <summary>
     /// Get All Hook
     /// </summary>
@@ -58,8 +54,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// List of Hook
     /// </returns>
     Task<List<Hook>> GetAsync(Expression<Func<Hook, bool>> expression);
-
-
     /// <summary>
     /// Find Hook By Key
     /// </summary>
@@ -67,7 +61,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// <param name="tenantId"></param>
     /// <returns></returns>
     Task<Hook> FindHookAsync(string key, string tenantId);
-
     /// <summary>
     /// Raise Hook
     /// </summary>
@@ -78,7 +71,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// List of Hook Response
     /// </returns>
     Task<IList<HookResponse>> RaiseHookAsync(string key, string tenantId, object data);
-
     /// <summary>
     /// Remove Hook Request
     /// </summary>
@@ -89,7 +81,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// Task
     /// </returns>
     Task RemoveRequestAsync(Guid hookRequestId);
-
     /// <summary>
     /// Get Hook Requests by HookId
     /// </summary>
@@ -98,7 +89,6 @@ public interface IHookService<TDbContext> where TDbContext : IIronHookContext
     /// List of Hook Request
     /// </returns>
     Task<List<HookRequest>> GetHookRequestsAsync(Guid hookId);
-
     /// <summary>
     /// Get Hook Logs
     /// </summary>
