@@ -3,7 +3,7 @@
 If HookService is not enough for you and you want to customize it, you should create a class that inherits IHookService<TDbContex>.
 
 ```csharp
-public class CustomizeHookService : IHookService<IronHookPostgreSqlDbContext>
+public class CustomizeHookService : IHookService
 {
     public Task<Hook> AddAsync(Hook hook)
     {
