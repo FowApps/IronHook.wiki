@@ -38,7 +38,7 @@ public void ConfigureServices(IServiceCollection services)
 
     services.AddIronHook(options =>
     {
-        options.UseNpgsql(Configuration.GetConnectionString("Default"));
+        options.UseNpgsql(Configuration.GetConnectionString("Default"), opts => opts.UseIronHookNpgsqlMigrations());
     });
 
     services.AddTransient<IHookOperator, CustomizeHookOperator>();
