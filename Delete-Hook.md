@@ -1,6 +1,6 @@
 ## Usage
 ### Step 1
-Get `IHookService<IronHookPostgreSqlDbContext>` from Dependency Injection.
+Get `IHookService` from Dependency Injection.
 
 ### Step 2
 ```csharp
