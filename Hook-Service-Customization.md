@@ -1,6 +1,6 @@
 ## Customization of Hook Service
 
-If HookService is not enough for you and you want to customize it, you should create a class that inherits IHookService<TDbContex>.
+If HookService is not enough for you and you want to customize it, you should create a class that inherits IHookService.
 
 ```csharp
 public class CustomizeHookService : IHookService
@@ -66,10 +66,10 @@ public void ConfigureServices(IServiceCollection services)
 
     services.AddIronHook(options =>
     {
-        options.UseNpgsql(Configuration.GetConnectionString("Default"));
+        options.UseNpgsql(Configuration.GetConnectionString("Default"), opts => opts.UseIronHookNpgsqlMigrations());
     });
 
-    services.AddTransient<IHookService<IronHookPostgreSqlDbContext>, CustomizeHookService>();
+    services.AddTransient<IHookService, CustomizeHookService>();
 
 }
 ```
@@ -77,9 +77,9 @@ public void ConfigureServices(IServiceCollection services)
 Or you can inherit from the DefaultHookService<TDbContext> class and override the methods you want.
 
 ```csharp
-public class CustomizeHookService : DefaultHookService<IronHookPostgreSqlDbContext>
+public class CustomizeHookService : DefaultHookService
 {
-    public CustomizeHookService(IronHookPostgreSqlDbContext dbContext, IHookOperator hookOperator) : base(dbContext, hookOperator)
+    public CustomizeHookService(IIronHookContextdbContext, IHookOperator hookOperator) : base(dbContext, hookOperator)
     {
     }
 
@@ -98,10 +98,10 @@ public void ConfigureServices(IServiceCollection services)
 
     services.AddIronHook(options =>
     {
-        options.UseNpgsql(Configuration.GetConnectionString("Default"));
+        options.UseNpgsql(Configuration.GetConnectionString("Default"), opts => opts.UseIronHookNpgsqlMigrations());
     });
 
-    services.AddTransient<IHookService<IronHookPostgreSqlDbContext>, CustomizeHookService>();
+    services.AddTransient<IHookService, CustomizeHookService>();
 
 }
 ```
