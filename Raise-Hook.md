@@ -11,7 +11,7 @@
 public class CustomersController : ControllerBase
 {
     private readonly SampleDbContext sampleDbContext;
-    private readonly IHookService<IronHookPostgreSqlDbContext> hookService;
+    private readonly IHookService hookService;
 
     /// <summary>
     /// Ctor
@@ -22,7 +22,7 @@ public class CustomersController : ControllerBase
     /// <param name="hookService">
     /// Hook Service
     /// </param>
-    public CustomersController(SampleDbContext sampleDbContext, IHookService<IronHookPostgreSqlDbContext> hookService)
+    public CustomersController(SampleDbContext sampleDbContext, IHookService hookService)
     {
         this.sampleDbContext = sampleDbContext;
         this.hookService = hookService;
